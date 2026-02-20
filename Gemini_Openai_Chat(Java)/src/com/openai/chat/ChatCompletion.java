@@ -113,7 +113,7 @@ public class ChatCompletion {
         // !!! REPLACE WITH YOUR ACTUAL GOOGLE_API_KEY !!!
         // It's highly recommended to use environment variables for API keys:
         // String apiKey = System.getenv("GOOGLE_API_KEY");
-        String apiKey = "AIzaSyABwoDPRHAo0he5CazlsZ_WasGLrj7-p3c"; // DON'T COMMIT THIS!
+        String apiKey = "YOUR_GOOGLE_GENERATIVE_API_KEY"; // DON'T COMMIT THIS!
 
         if (apiKey == null || apiKey.isEmpty() || apiKey.equals("YOUR_GOOGLE_GENERATIVE_AI_API_KEY")) {
             System.err.println("Error: GOOGLE_API_KEY is not set. Please provide your API key.");
@@ -159,3 +159,4 @@ public class ChatCompletion {
     }
     
 }
+
